@@ -1,0 +1,32 @@
+{
+  "slug": "nuvemshop-nuvemshop-frete-real-cubagem-marge",
+  "name": "Nuvemshop Frete-Real Cubagem & Margem Guard",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Logística e Precificação",
+  "pitch_summary": "Automatiza o cálculo de frete real aplicando o fator de cubagem (1:166) sobre dimensões reais do produto para evitar prejuízo em envios, bloqueando vendas onde o custo logístico supera a margem líquida definida.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_product_dimensions",
+    "calculate_volumetric_weight",
+    "validate_shipping_margin_threshold"
+  ],
+  "sample_payload": {
+    "product_id": 987654321,
+    "actual_weight_kg": 2.5,
+    "dimensions_cm": {
+      "width": 40,
+      "height": 30,
+      "depth": 20
+    },
+    "shipping_cost_api": 45.5,
+    "min_margin_percentage": 0.15,
+    "apply_cubage_factor": true
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "read_shipping"
+  ],
+  "payment_url": "https://buy.stripe.com/00waEZgMFbSq4y0gUH9MZ3x"
+}
